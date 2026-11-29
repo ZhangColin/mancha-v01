@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "mancha-story-canon-v1",
+  "seriesId": "XHC",
+  "seriesTitle": "星火仓",
+  "episodeId": "XHC-S01-E01",
+  "episodeTitle": "最后一枚螺丝",
+  "source": {
+    "type": "production_episode_contract",
+    "path": "爆款漫剧/prompt-library-app/data/episodes.json",
+    "rule": "仅使用原剧已登记命名主体；禁止自行创造姓名或用非正式别名替换"
+  },
+  "namedSubjects": [
+    {
+      "assetPrefix": "C:P-LJX",
+      "canonicalName": "林见星",
+      "kind": "human"
+    },
+    {
+      "assetPrefix": "C:P-LS",
+      "canonicalName": "螺丝",
+      "kind": "robot"
+    }
+  ],
+  "forbiddenUnverifiedAliases": ["林小满", "小铁"]
+}

@@ -1,0 +1,33 @@
+kind = "web"
+previewPath = "/"
+title = "Mancha MissionTactile"
+description = "A mobile-first Mancha mission console for inspecting scenes, locking anomalies, and progressing through episodic shots."
+version = "1.0.0"
+id = "artifacts/mancha-tactile"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/", "/tactile/" ]
+localPort = 23135
+
+[services.development]
+run = "pnpm --filter @workspace/mancha-tactile run dev"
+
+[services.production]
+serve = "static"
+publicDir = "artifacts/mancha-tactile/dist/public"
+
+[services.production.build]
+args = [ "pnpm", "--filter", "@workspace/mancha-tactile", "run", "build" ]
+
+[services.production.build.env]
+NODE_ENV = "production"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23135"
+BASE_PATH = "/"

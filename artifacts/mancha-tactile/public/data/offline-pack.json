@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "mancha-offline-pack-v1",
+  "cacheVersion": "mancha-puzzle-v13",
+  "core": [
+    "/",
+    "/qa",
+    "/data/content-manifest.json",
+    "/data/candidate-assets.json",
+    "/data/image-manifest.json",
+    "/data/puzzle-contract.json",
+    "/data/story-canon.json",
+    "/data/event-contract.json",
+    "/data/game-asset-ledger.json",
+    "/data/release-gate.json",
+    "/data/prd-acceptance-matrix.json"
+  ],
+  "images": [
+    "/assets/sh001-first-v03.png",
+    "/assets/sh003-first-v02.png",
+    "/assets/sh003-first-v03.png",
+    "/assets/sh003-last-v03.png",
+    "/assets/sh005-action-v03.png",
+    "/assets/sh005-first-v03.png",
+    "/assets/sh002-first-v02.png",
+    "/assets/sh002-action-v04.png",
+    "/assets/sh002-last-v06.png",
+    "/assets/sh004-first-v02.png",
+    "/assets/sh004-action-v02.png",
+    "/assets/sh004-last-v02.png"
+  ],
+  "responsiveImageManifest": "/data/image-manifest.json",
+  "excludedLargeMedia": [".mp4"]
+}

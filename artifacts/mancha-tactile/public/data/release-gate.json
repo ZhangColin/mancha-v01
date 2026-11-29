@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "mancha-release-gate-v1",
+  "product": "漫茬 V0.1",
+  "scope": "internal_prototype_only",
+  "targetCarrier": null,
+  "status": "blocked_missing_release_evidence",
+  "externalReleaseAllowed": false,
+  "requirements": {
+    "targetCarrierSelected": false,
+    "allGameAssetRightsApproved": false,
+    "allRewardVideosProductionApprovedAndPreferred": false,
+    "allPuzzlesIndependentBlindQaPassed": false,
+    "privacyPolicyAndConsentReviewed": false,
+    "minorProtectionReviewed": false,
+    "advertisingAndSharingRulesReviewed": false,
+    "carrierSpecificFilingAndApprovalReviewed": false,
+    "publicStoryDisclosureApproved": false
+  },
+  "carrierOptionsRequiringSeparateReview": [
+    "web_h5",
+    "native_app",
+    "wechat_mini_game",
+    "douyin_mini_game"
+  ],
+  "rules": [
+    "内部原型可运行不等于允许公开上线。",
+    "游戏不得修改漫剧生产审核、优选、提交或组装状态。",
+    "未选择最终载体前不得把任一平台要求标记为已完成。",
+    "真实广告、强制分享、账号、排行榜和付费功能不属于 V0.1。"
+  ]
+}

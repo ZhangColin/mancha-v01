@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "mancha-expansion-gate-v1",
+  "episodeId": "XHC-S01-E01",
+  "currentPlayablePackage": {
+    "shots": ["SH001", "SH003", "SH005"],
+    "rounds": 9,
+    "status": "technical_pass_pending_blind_qa"
+  },
+  "targetExpansion": {
+    "shots": ["SH002", "SH004"],
+    "fullEpisodeShotCount": 5,
+    "status": "blocked_waiting_for_real_playtest_gate"
+  },
+  "requiredEvidence": {
+    "anonymousPlaytestSessions": { "minimum": 5, "maximum": 10 },
+    "tutorialUnderstandingRate": { "minimumPercent": 90 },
+    "firstShotCompletionRate": { "minimumPercent": 60 },
+    "threeShotCompletionRate": { "minimumPercent": 35 },
+    "rewardVideoCompletionRate": { "minimumPercent": 80 },
+    "postRewardNextClickRate": { "minimumPercent": 35 },
+    "unfairFeedbackRate": { "maximumPercent": 10 },
+    "controlledDifferenceProduction": { "minimumSamples": 5, "maximumMedianMinutes": 10 },
+    "sampledShotTaskYield": { "minimumSampledShots": 3, "minimumPercentWithThreeQaPassedTasks": 40 },
+    "independentBlindReviewersPerPuzzle": { "minimum": 2 }
+  },
+  "candidateShots": [
+    {
+      "shotId": "XHC-S01-E01-SH002",
+      "timeRangeSec": [5, 10],
+      "recommendedMode": "sequence_order",
+      "namedSubjects": ["林见星", "螺丝"],
+      "storyContract": "林见星用卡榫卡停液压缝，拉住仍被铁链缠住的螺丝滚出压缩区；压缩墙在身后闭合。",
+      "candidateAsset": {
+        "sourceAssetKeys": [
+          "REF-E01-SH002-FIRST|v02|25d7db3cfff2deaa419b47eb82e4f68f1dc80402341510e4a259b7bf2c032043",
+          "REF-E01-SH002-ACTION|v04|07a2798c6ec789864ae73e4beb7361b3d2141ad8059b8345cca76af54c90ac03",
+          "REF-E01-SH002-LAST|v06|29875946179d1bdc23445d680043eb0f2f1deafe4ba19c33d3c9a43bd060f3ba"
+        ],
+        "sourcePaths": [
+          "attached_assets/REF-E01-SH002-FIRST-v02_1788013247682.png",
+          "attached_assets/REF-E01-SH002-ACTION-v04_1788013247681.png",
+          "attached_assets/REF-E01-SH002-LAST-v06_1788013247681.png"
+        ],
+        "sourceVersions": ["v02", "v04", "v06"],
+        "sourceSha256": [
+          "25d7db3cfff2deaa419b47eb82e4f68f1dc80402341510e4a259b7bf2c032043",
+          "07a2798c6ec789864ae73e4beb7361b3d2141ad8059b8345cca76af54c90ac03",
+          "29875946179d1bdc23445d680043eb0f2f1deafe4ba19c33d3c9a43bd060f3ba"
+        ],
+        "productionStatus": "已导入候选 / 待审核",
+        "gameStatus": "candidate_imported",
+        "runtimeAssets": {
+          "hook": "/assets/sh002-first-v02.png",
+          "observation": "/assets/sh002-action-v04.png",
+          "lastFrame": "/assets/sh002-last-v06.png",
+          "rewardVideo": "/assets/reward-sh002-v01.mp4"
+        }
+      }
+    },
+    {
+      "shotId": "XHC-S01-E01-SH004",
+      "timeRangeSec": [16, 22],
+      "recommendedMode": "controlled_difference",
+      "namedSubjects": ["林见星"],
+      "storyContract": "林见星确认压缩墙关闭后转身，首次看见灰黄天空和成山废舰，并说这不是她的仓库。",
+      "candidateAssets": [
+        {
+          "sourceAssetKey": "REF-E01-SH004-FIRST|v02|07f1ae4450a4fd9250d509f4a19675422007fe9ac0cdd2906eee5738a5cba07f",
+          "sourceVersion": "v02",
+          "sourcePath": "attached_assets/1_REF-E01-SH004-FIRST-v02_1788013870025.png",
+          "sourceSha256": "07f1ae4450a4fd9250d509f4a19675422007fe9ac0cdd2906eee5738a5cba07f",
+          "importedFile": "/assets/sh004-first-v02.png",
+          "productionStatus": "已导入候选 / 待审核",
+          "gameStatus": "candidate_imported"
+        },
+        {
+          "sourceAssetKey": "REF-E01-SH004-ACTION|v02|ce14607d947939f091f1a692168e1c70c8fedd7cc16da68b5577ee98c40f358f",
+          "sourceVersion": "v02",
+          "sourcePath": "attached_assets/0_REF-E01-SH004-ACTION-v02_1788013870024.png",
+          "sourceSha256": "ce14607d947939f091f1a692168e1c70c8fedd7cc16da68b5577ee98c40f358f",
+          "importedFile": "/assets/sh004-action-v02.png",
+          "productionStatus": "已导入候选 / 待审核",
+          "gameStatus": "candidate_imported"
+        },
+        {
+          "sourceAssetKey": "REF-E01-SH004-LAST|v02|6a71a5704a5747f30722bf0e025630041246967b78935818652a60f8ac8cc34e",
+          "sourceVersion": "v02",
+          "sourcePath": "attached_assets/2_REF-E01-SH004-LAST-v02_1788013870027.png",
+          "sourceSha256": "6a71a5704a5747f30722bf0e025630041246967b78935818652a60f8ac8cc34e",
+          "importedFile": "/assets/sh004-last-v02.png",
+          "productionStatus": "已导入候选 / 待审核",
+          "gameStatus": "candidate_imported"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "未达到真实试玩门槛前，不把 SH002、SH004 接入玩家路线。",
+    "候选登记不改变素材的漫剧生产审核、优选、提交或组装状态。",
+    "只使用原剧生产合同登记的命名主体，不新增人物姓名。",
+    "不进行额外付费图片或视频生成，除非另行授权。"
+  ]
+}

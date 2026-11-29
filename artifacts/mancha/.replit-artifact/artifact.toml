@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/legacy/"
+title = "Mancha"
+description = "The existing Mancha web product, ported with its original interface and mission-based interactive experience for users."
+version = "1.0.0"
+id = "artifacts/mancha"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/legacy/" ]
+localPort = 20897
+
+[services.development]
+run = "pnpm --filter @workspace/mancha run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mancha", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/mancha/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20897"
+BASE_PATH = "/legacy/"

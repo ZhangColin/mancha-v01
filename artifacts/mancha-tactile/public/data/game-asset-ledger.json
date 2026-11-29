@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "mancha-game-asset-ledger-v1",
+  "episodeId": "XHC-S01-E01",
+  "productionStatePolicy": "read_only_never_promoted_by_game",
+  "stateMachine": [
+    "discovered",
+    "rights_checked",
+    "candidate",
+    "needs_edit",
+    "annotated",
+    "qa_passed",
+    "publishable",
+    "blocked",
+    "retired"
+  ],
+  "assets": [
+    {
+      "assetType": "image",
+      "file": "/assets/sh001-first-v03.png",
+      "sourceAssetKey": "REF-E01-SH001-FIRST|v03|06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+      "productionStatus": "待重审 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入内部原型；尚无发行权证据" }]
+    },
+    {
+      "assetType": "image",
+      "file": "/assets/sh003-first-v02.png",
+      "sourceAssetKey": "REF-E01-SH003-FIRST|v02|ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+      "productionStatus": "继承前镜尾帧 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入历史生成结果用于内部原型；当前首帧已改为继承前镜尾帧，且尚无发行权证据" }]
+    },
+    {
+      "assetType": "image",
+      "file": "/assets/sh003-first-v03.png",
+      "sourceAssetKey": "REF-E01-SH003-FIRST|v03|adba2576df9ee59010110c23ef8092f5cfabe3719c6dee6b2611701def583b0b",
+      "productionStatus": "继承前镜尾帧 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入历史生成结果用于内部原型；当前首帧已改为继承前镜尾帧，且尚无发行权证据" }]
+    },
+    {
+      "assetType": "image",
+      "file": "/assets/sh003-last-v03.png",
+      "sourceAssetKey": "REF-E01-SH003-LAST|v03|58def3f3d5a6ad31dfa24e109d5329cbd54d2b75131de1b930ca355835dbf5e5",
+      "productionStatus": "待重审 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入内部原型；尚无发行权证据" }]
+    },
+    {
+      "assetType": "image",
+      "file": "/assets/sh005-action-v03.png",
+      "sourceAssetKey": "REF-E01-SH005-ACTION|v03|05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+      "productionStatus": "待重审 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入内部原型；尚无发行权证据" }]
+    },
+    {
+      "assetType": "image",
+      "file": "/assets/sh005-first-v03.png",
+      "sourceAssetKey": "REF-E01-SH005-FIRST|v03|cda1778921b6ea1c29bf230b98f03d9d1441da11555b3b0d4f61ee07279f3875",
+      "productionStatus": "继承前镜尾帧 / 已生成待审核",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "只读导入历史生成结果用于内部原型；当前首帧已改为继承前镜尾帧，且尚无发行权证据" }]
+    },
+    {
+      "assetType": "reward_video",
+      "file": "/assets/reward-sh001.mp4",
+      "sourceAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-0-5|f4ab03a6c9a9743aa9961be19396eb764a579946bea9f9b485e60f71864f6b74",
+      "productionStatus": "未登记正式生产审核/优选",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "production_registration_unverified", "independent_audio_visual_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "按已登记时间段只读切出内部奖励片；尚无发行权与正式生产审核证据" }]
+    },
+    {
+      "assetType": "reward_video",
+      "file": "/assets/reward-sh003.mp4",
+      "sourceAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-10-16|60473935c7ed7e8b515cabce78b6609e4debcd1af52963cb9abe5c8a6c6baada",
+      "productionStatus": "未登记正式生产审核/优选",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "production_registration_unverified", "independent_audio_visual_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "按已登记时间段只读切出内部奖励片；尚无发行权与正式生产审核证据" }]
+    },
+    {
+      "assetType": "reward_video",
+      "file": "/assets/reward-sh005.mp4",
+      "sourceAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-22-32|1852472e250b3cc8958ac09442a5fc7054a3825ba95c79b82d24a693fa52264e",
+      "productionStatus": "未登记正式生产审核/优选",
+      "gameState": "discovered",
+      "internalPrototypeException": true,
+      "blockers": ["game_rights_unverified", "production_registration_unverified", "independent_audio_visual_qa_pending"],
+      "history": [{ "from": null, "to": "discovered", "reason": "按已登记时间段只读切出内部奖励片；尚无发行权与正式生产审核证据" }]
+    }
+    ,
+    {
+      "assetType": "reward_video",
+      "shotId": "XHC-S01-E01-SH002",
+      "file": "/assets/reward-sh002-v01.mp4",
+      "sourceAssetKey": "jimeng-2026-08-15-6670-生成一段5秒、9_16竖屏、720p、电影级近写实中国科幻漫剧片段。真实东亚成_1788013413595.mp4|v01|de4c0f788baa2bd651e09a460a0837c7d851e762c923318fc781b033cb9a607b",
+      "sourceSha256": "de4c0f788baa2bd651e09a460a0837c7d851e762c923318fc781b033cb9a607b",
+      "productionStatus": "已导入候选 / 待审核",
+      "gameState": "candidate",
+      "internalPrototypeException": false,
+      "blockers": ["game_rights_unverified", "independent_audio_visual_qa_pending"],
+      "history": [{ "from": null, "to": "candidate", "reason": "导入用户提供的 SH002 候选奖励片；尚无发行权与独立视听审核证据" }]
+    },
+    {
+      "assetType": "reward_video",
+      "shotId": "XHC-S01-E01-SH004",
+      "file": "/assets/reward-sh004-v01.mp4",
+      "sourceAssetKey": "jimeng-2026-08-15-9716-生成一段6秒、9_16竖屏、720p、电影级近写实中国科幻漫剧片段。真实东_1788013826213.mp4|v01|199dbe120ee101029f9d361d0f9f779d1ac18dde3f7418750f043cfbe156f43d",
+      "sourceSha256": "199dbe120ee101029f9d361d0f9f779d1ac18dde3f7418750f043cfbe156f43d",
+      "productionStatus": "已导入候选 / 待审核",
+      "gameState": "candidate",
+      "internalPrototypeException": false,
+      "blockers": ["game_rights_unverified", "independent_audio_visual_qa_pending"],
+      "history": [{ "from": null, "to": "candidate", "reason": "导入用户提供的 SH004 候选奖励片；尚无发行权与独立视听审核证据" }]
+    }
+  ],
+  "candidateAssets": [
+    {
+      "assetType": "image",
+      "shotId": "XHC-S01-E01-SH002",
+      "sourceAssetKeys": [
+        "REF-E01-SH002-FIRST|v02|25d7db3cfff2deaa419b47eb82e4f68f1dc80402341510e4a259b7bf2c032043",
+        "REF-E01-SH002-ACTION|v04|07a2798c6ec789864ae73e4beb7361b3d2141ad8059b8345cca76af54c90ac03",
+        "REF-E01-SH002-LAST|v06|29875946179d1bdc23445d680043eb0f2f1deafe4ba19c33d3c9a43bd060f3ba"
+      ],
+      "sourcePaths": [
+        "attached_assets/REF-E01-SH002-FIRST-v02_1788013247682.png",
+        "attached_assets/REF-E01-SH002-ACTION-v04_1788013247681.png",
+        "attached_assets/REF-E01-SH002-LAST-v06_1788013247681.png"
+      ],
+      "sourceVersions": ["v02", "v04", "v06"],
+      "sourceSha256": [
+        "25d7db3cfff2deaa419b47eb82e4f68f1dc80402341510e4a259b7bf2c032043",
+        "07a2798c6ec789864ae73e4beb7361b3d2141ad8059b8345cca76af54c90ac03",
+        "29875946179d1bdc23445d680043eb0f2f1deafe4ba19c33d3c9a43bd060f3ba"
+      ],
+      "productionStatus": "已导入候选 / 待审核",
+      "gameState": "candidate",
+      "importState": "candidate_imported",
+      "importedFiles": [
+        "/assets/sh002-first-v02.png",
+        "/assets/sh002-action-v04.png",
+        "/assets/sh002-last-v06.png"
+      ],
+      "runtimeAssets": {
+        "hook": "/assets/sh002-first-v02.png",
+        "observation": "/assets/sh002-action-v04.png",
+        "lastFrame": "/assets/sh002-last-v06.png"
+      },
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"]
+    },
+    {
+      "assetType": "image",
+      "shotId": "XHC-S01-E01-SH004",
+      "sourceAssetKeys": [
+        "REF-E01-SH004-FIRST|v02|07f1ae4450a4fd9250d509f4a19675422007fe9ac0cdd2906eee5738a5cba07f",
+        "REF-E01-SH004-ACTION|v02|ce14607d947939f091f1a692168e1c70c8fedd7cc16da68b5577ee98c40f358f",
+        "REF-E01-SH004-LAST|v02|6a71a5704a5747f30722bf0e025630041246967b78935818652a60f8ac8cc34e"
+      ],
+      "sourcePaths": [
+        "attached_assets/1_REF-E01-SH004-FIRST-v02_1788013870025.png",
+        "attached_assets/0_REF-E01-SH004-ACTION-v02_1788013870024.png",
+        "attached_assets/2_REF-E01-SH004-LAST-v02_1788013870027.png"
+      ],
+      "sourceVersions": ["v02", "v02", "v02"],
+      "sourceSha256": [
+        "07f1ae4450a4fd9250d509f4a19675422007fe9ac0cdd2906eee5738a5cba07f",
+        "ce14607d947939f091f1a692168e1c70c8fedd7cc16da68b5577ee98c40f358f",
+        "6a71a5704a5747f30722bf0e025630041246967b78935818652a60f8ac8cc34e"
+      ],
+      "productionStatus": "已导入候选 / 待审核",
+      "gameState": "candidate",
+      "importState": "candidate_imported",
+      "importedFiles": [
+        "/assets/sh004-first-v02.png",
+        "/assets/sh004-action-v02.png",
+        "/assets/sh004-last-v02.png"
+      ],
+      "runtimeAssets": {
+        "hook": "/assets/sh004-first-v02.png",
+        "observation": "/assets/sh004-last-v02.png",
+        "referenceBoard": "/assets/sh004-action-v02.png",
+        "lastFrame": "/assets/sh004-last-v02.png"
+      },
+      "blockers": ["game_rights_unverified", "independent_blind_qa_pending"]
+    }
+  ]
+}

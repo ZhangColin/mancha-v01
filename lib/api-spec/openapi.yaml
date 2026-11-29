@@ -1,0 +1,357 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: auth
+    description: Local email and password authentication
+  - name: progress
+    description: Authenticated Mancha progress operations
+  - name: candidate-reviews
+    description: Admin-managed candidate publication operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /auth/register:
+    post:
+      operationId: registerAccount
+      tags: [auth]
+      summary: Create a local email account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AuthCredentials"
+      responses:
+        "201":
+          description: Account created and session started
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "400":
+          description: Invalid email or password
+        "409":
+          description: Email already registered
+  /auth/login:
+    post:
+      operationId: loginAccount
+      tags: [auth]
+      summary: Sign in with a local email account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AuthCredentials"
+      responses:
+        "200":
+          description: Signed-in account
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "400":
+          description: Invalid email or password
+        "401":
+          description: Invalid login
+  /auth/me:
+    get:
+      operationId: getCurrentAccount
+      tags: [auth]
+      summary: Read the current local account
+      security:
+        - localSession: []
+      responses:
+        "200":
+          description: Current account
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "401":
+          description: Authentication required
+  /auth/logout:
+    post:
+      operationId: logoutAccount
+      tags: [auth]
+      summary: End the current local session
+      security:
+        - localSession: []
+      responses:
+        "204":
+          description: Session ended
+  /progress:
+    get:
+      operationId: getProgress
+      tags: [progress]
+      summary: Read the signed-in user's Mancha progress
+      security:
+        - localSession: []
+      responses:
+        "200":
+          description: Progress snapshot and event log
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CloudProgress"
+        "401":
+          description: Authentication required
+    put:
+      operationId: saveProgress
+      tags: [progress]
+      summary: Save the signed-in user's Mancha progress
+      security:
+        - localSession: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SaveProgressRequest"
+      responses:
+        "200":
+          description: Saved progress snapshot
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CloudProgress"
+        "400":
+          description: Invalid progress
+        "401":
+          description: Authentication required
+  /progress/events:
+    post:
+      operationId: saveProgressEvents
+      tags: [progress]
+      summary: Append authenticated user events
+      security:
+        - localSession: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SaveEventsRequest"
+      responses:
+        "200":
+          description: Updated progress and event log
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CloudProgress"
+        "401":
+          description: Authentication required
+  /candidate-reviews:
+    get:
+      operationId: getCandidateReviewStatuses
+      tags: [candidate-reviews]
+      summary: Read candidate publication statuses visible to the current account
+      security:
+        - localSession: []
+      responses:
+        "200":
+          description: Candidate statuses; non-admin accounts receive approved entries only
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CandidateReviewResponse"
+        "401":
+          description: Authentication required
+  /candidate-reviews/{shotId}:
+    put:
+      operationId: updateCandidateReviewStatus
+      tags: [candidate-reviews]
+      summary: Update a candidate publication status as an administrator
+      security:
+        - localSession: []
+      parameters:
+        - name: shotId
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CandidateReviewInput"
+      responses:
+        "200":
+          description: Updated candidate statuses
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CandidateReviewResponse"
+        "400":
+          description: Invalid candidate status
+        "401":
+          description: Authentication required
+        "403":
+          description: Administrator access required
+components:
+  securitySchemes:
+    localSession:
+      type: apiKey
+      in: cookie
+      name: mancha_session
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    AuthCredentials:
+      type: object
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+          minLength: 8
+          maxLength: 128
+      required:
+        - email
+        - password
+    AuthUser:
+      type: object
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        isAdmin:
+          type: boolean
+      required:
+        - id
+        - email
+        - isAdmin
+    CandidateReviewInput:
+      type: object
+      properties:
+        status:
+          type: string
+          enum: [pending, approved, rejected]
+      required:
+        - status
+    CandidateReviewResponse:
+      type: object
+      properties:
+        statuses:
+          type: object
+          additionalProperties:
+            type: string
+            enum: [pending, approved, rejected]
+      required:
+        - statuses
+    AuthResponse:
+      type: object
+      properties:
+        user:
+          $ref: "#/components/schemas/AuthUser"
+      required:
+        - user
+    SaveProgressRequest:
+      type: object
+      properties:
+        progress:
+          type: object
+          additionalProperties: true
+        clientUpdatedAt:
+          type: string
+          format: date-time
+        events:
+          type: array
+          items:
+            $ref: "#/components/schemas/GameEvent"
+      required:
+        - progress
+    SaveEventsRequest:
+      type: object
+      properties:
+        events:
+          type: array
+          items:
+            $ref: "#/components/schemas/GameEvent"
+      required:
+        - events
+    CloudProgress:
+      type: object
+      properties:
+        progress:
+          type:
+            - object
+            - "null"
+          additionalProperties: true
+        events:
+          type: array
+          items:
+            $ref: "#/components/schemas/GameEvent"
+        version:
+          type: number
+        updatedAt:
+          type:
+            - string
+            - "null"
+          format: date-time
+      required:
+        - progress
+        - events
+        - version
+        - updatedAt
+    GameEvent:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        at:
+          type: string
+          format: date-time
+        episodeId:
+          type: string
+        shotId:
+          type: string
+        puzzleId:
+          type: string
+        level:
+          type: number
+        round:
+          type: number
+        data:
+          type: object
+          additionalProperties: true
+      required:
+        - id
+        - name
+        - at
+        - episodeId
+        - shotId
+        - puzzleId
+        - level
+        - round
+        - data
+

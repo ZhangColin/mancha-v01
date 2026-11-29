@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "mancha-prd-acceptance-matrix-v2",
+  "sourceDocument": "docs/漫茬-PRD-v0.1.md",
+  "auditedAt": "2026-08-20",
+  "scope": "XHC-S01-E01 minimum playable package: SH001, SH003, SH005, 9 rounds",
+  "completionPolicy": "local verification cannot replace named human evidence, rights evidence, production approval, or release approval",
+  "statusDefinitions": {
+    "verified_local": "implemented and covered by current local automated evidence",
+    "implemented_awaiting_human_evidence": "implementation exists, but the PRD explicitly requires real-person or real-device evidence",
+    "conditional_not_unlocked": "the PRD says this work starts only after the MVP evidence gate passes",
+    "external_approval_required": "requires an authority or rights record outside this game repository",
+    "not_in_v0_1": "the PRD explicitly excludes this item from V0.1"
+  },
+  "requirements": [
+    {
+      "id": "P0-01",
+      "section": "10.1",
+      "requirement": "章节、镜头、回合三级结构与锁定状态",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "public/data/puzzle-contract.json", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P0-02",
+      "section": "10.1",
+      "requirement": "同裁切、同尺寸 A/B 图与文件哈希校验",
+      "status": "verified_local",
+      "evidence": ["app/observation-window.ts", "public/data/content-manifest.json", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P0-03",
+      "section": "10.1",
+      "requirement": "圆形与多边形热点、归一化坐标、双图命中",
+      "status": "verified_local",
+      "evidence": ["app/difference-content.ts", "app/hotspot-logic.ts", "public/data/puzzle-contract.json"]
+    },
+    {
+      "id": "P0-04",
+      "section": "10.1 / 16.2",
+      "requirement": "正确、错误、重复点击和完成反馈在真实窄屏全流程可理解",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/page.tsx", "app/qa/page.tsx", "app/qa/acceptance-run-panel.tsx", "app/api/acceptance-ledger/route.ts", "app/acceptance-run-contract.ts", "app/acceptance-gate.ts"]
+    },
+    {
+      "id": "P0-05",
+      "section": "10.1",
+      "requirement": "回合、镜头、章节进度与本机恢复",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/reward-state.ts", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P0-06",
+      "section": "10.1",
+      "requirement": "每镜一次免费提示并记录使用时机",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "public/data/event-contract.json"]
+    },
+    {
+      "id": "P0-07",
+      "section": "10.1",
+      "requirement": "找茬回合 30 秒倒计时、点错扣 3 秒、归零失败；排序/选择三次容错；免费重试并保留已完成回合和稍后继续",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/countdown-logic.ts", "app/tutorial-logic.ts", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P0-08",
+      "section": "10.1 / 16.2",
+      "requirement": "奖励视频重播、静音、字幕、失败重试及真实音画边界检查",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/page.tsx", "public/data/content-manifest.json", "app/qa/page.tsx", "app/qa/acceptance-run-panel.tsx", "app/api/acceptance-ledger/route.ts", "app/acceptance-gate.ts"]
+    },
+    {
+      "id": "P0-09",
+      "section": "10.1 / 13.1",
+      "requirement": "本地匿名事件及 JSON/CSV 导出",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/event-logic.ts", "public/data/event-contract.json"]
+    },
+    {
+      "id": "P0-10",
+      "section": "10.1 / 12",
+      "requirement": "显示 puzzleId、源键、版本、哈希和审核状态",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "public/data/content-manifest.json", "public/data/puzzle-contract.json"]
+    },
+    {
+      "id": "P0-11",
+      "section": "10.1 / 16.1",
+      "requirement": "360–430 CSS px 竖屏适配与稳定命中",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/globals.css", "app/viewport-logic.ts", "app/qa/page.tsx", "app/qa/acceptance-run-panel.tsx", "app/acceptance-run-contract.ts", "app/acceptance-gate.ts"]
+    },
+    {
+      "id": "P0-12",
+      "section": "10.1 / 16.2",
+      "requirement": "图片离线缓存与真实弱网下视频失败不撤销通关",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["public/sw.js", "public/data/offline-pack.json", "app/reward-state.ts", "app/qa/acceptance-run-panel.tsx", "app/api/acceptance-ledger/route.ts", "app/acceptance-gate.ts"]
+    },
+    {
+      "id": "P1-01",
+      "section": "10.2",
+      "requirement": "ACTION 四宫格切分与排序题",
+      "status": "verified_local",
+      "evidence": ["app/sequence-logic.ts", "app/page.tsx", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P1-02",
+      "section": "10.2",
+      "requirement": "导演选择与书面连续性题",
+      "status": "verified_local",
+      "evidence": ["app/director-logic.ts", "public/data/puzzle-contract.json"]
+    },
+    {
+      "id": "P1-03",
+      "section": "10.2 / 15.1",
+      "requirement": "当前最小包章节地图与三镜剧情回顾",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P1-04",
+      "section": "10.2",
+      "requirement": "不泄露答案的匿名成绩分享卡",
+      "status": "verified_local",
+      "evidence": ["app/share-card.ts", "app/page.tsx", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "P1-05",
+      "section": "10.2 / 11.6",
+      "requirement": "素材登记、热点标注、项目台账、技术检查和两名独立盲测工作台",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/qa/page.tsx", "app/api/qa-ledger/route.ts", "app/qa-logic.ts", "app/qa-records.ts", "db/schema.ts", "drizzle/0000_charming_mastermind.sql", "drizzle/0001_classy_dreadnoughts.sql"]
+    },
+    {
+      "id": "P1-06",
+      "section": "10.2",
+      "requirement": "多语言文案槽位与 AI 生成内容说明",
+      "status": "verified_local",
+      "evidence": ["app/i18n.ts", "app/page.tsx", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "UX-01",
+      "section": "6.1 / 8.1",
+      "requirement": "单镜依次包含 3–5 秒完整剧情钩子、挑战、成绩结算、竖屏奖励和剧情动作式续玩入口",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/globals.css", "public/data/event-contract.json", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "UX-02",
+      "section": "8 / 8.2",
+      "requirement": "16:9 双观察窗上下满宽、同裁切同步变换、完整 9:16 奖励和非纯色反馈",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/globals.css", "app/observation-window.ts", "app/viewport-logic.ts", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "UX-03",
+      "section": "8.2",
+      "requirement": "主要按钮、链接、勾选行和同步缩放控件具备至少 44 CSS px 触控目标",
+      "status": "verified_local",
+      "evidence": ["app/globals.css", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "UX-04",
+      "section": "9.1 / 9.3",
+      "requirement": "免费重试、稍后继续和自愿分享均不以广告或强制分享阻断核心循环",
+      "status": "verified_local",
+      "evidence": ["app/page.tsx", "app/share-card.ts", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "GOV-01",
+      "section": "11.1",
+      "requirement": "游戏素材状态与漫剧生产状态完全分离",
+      "status": "verified_local",
+      "evidence": ["app/asset-governance.ts", "public/data/game-asset-ledger.json"]
+    },
+    {
+      "id": "GOV-02",
+      "section": "11.2 / 11.4",
+      "requirement": "源路径、版本 sidecar、审核记录、加工批次和哈希可追溯",
+      "status": "verified_local",
+      "evidence": ["public/data/content-manifest.json", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "GOV-03",
+      "section": "11.3",
+      "requirement": "游戏素材状态机、阻断状态和历史原因",
+      "status": "verified_local",
+      "evidence": ["app/asset-governance.ts", "public/data/game-asset-ledger.json", "tests/rendered-html.test.mjs"]
+    },
+    {
+      "id": "GOV-04",
+      "section": "11.5 / 18",
+      "requirement": "发行权、肖像商标、剧情泄露和品牌质量入池检查",
+      "status": "external_approval_required",
+      "evidence": ["public/data/game-asset-ledger.json", "public/data/release-gate.json"]
+    },
+    {
+      "id": "DATA-01",
+      "section": "13.1",
+      "requirement": "最小事件字段、重玩会话隔离和 0–1 点击坐标",
+      "status": "verified_local",
+      "evidence": ["app/event-logic.ts", "app/page.tsx", "public/data/event-contract.json"]
+    },
+    {
+      "id": "DATA-02",
+      "section": "13.2",
+      "requirement": "试玩指标、生产效率和证据门禁按 PRD 门槛计算",
+      "status": "verified_local",
+      "evidence": ["app/playtest-records.ts", "app/playtest-report.ts", "app/playtest-ledger-contract.ts", "app/api/playtest-ledger/route.ts", "app/content-metrics.ts", "app/acceptance-gate.ts", "app/mvp-gate.ts", "db/schema.ts", "drizzle/0002_massive_baron_strucker.sql", "drizzle/0003_volatile_photon.sql"]
+    },
+    {
+      "id": "MVP-01",
+      "section": "15.1",
+      "requirement": "3 镜、9–11 回合最小可测包",
+      "status": "verified_local",
+      "evidence": ["public/data/puzzle-contract.json", "app/page.tsx"]
+    },
+    {
+      "id": "MVP-02",
+      "section": "15.3 / 16.1",
+      "requirement": "全部关卡由真实制作人、技术检查人与两名非制作盲测者完成 QA",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/qa/page.tsx", "app/qa-logic.ts"]
+    },
+    {
+      "id": "MVP-03",
+      "section": "13.2 / 19",
+      "requirement": "5–10 名真实内部测试者指标报告",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/playtest-records.ts", "app/playtest-report.ts", "app/playtest-ledger-contract.ts", "app/api/playtest-ledger/route.ts", "app/qa/page.tsx", "db/schema.ts"]
+    },
+    {
+      "id": "MVP-04",
+      "section": "13.2 / 15.3",
+      "requirement": "至少 5 组真实制作工时及抽样镜头合格任务产出率",
+      "status": "implemented_awaiting_human_evidence",
+      "evidence": ["app/content-metrics.ts", "app/qa/page.tsx"]
+    },
+    {
+      "id": "EXP-01",
+      "section": "15.2",
+      "requirement": "SH002、SH004、完整 32 秒回顾和 E02 入口",
+      "status": "conditional_not_unlocked",
+      "evidence": ["public/data/expansion-gate.json", "app/mvp-gate.ts"]
+    },
+    {
+      "id": "REL-01",
+      "section": "18",
+      "requirement": "选定载体后的发行权、生产审核、隐私、未成年人、广告和平台专项批准",
+      "status": "external_approval_required",
+      "evidence": ["public/data/release-gate.json"]
+    },
+    {
+      "id": "NG-01",
+      "section": "4.2 / 10.3",
+      "requirement": "真实广告、账号、排行榜、商城、付费道具和社交关系链",
+      "status": "not_in_v0_1",
+      "evidence": ["docs/漫茬-PRD-v0.1.md", "public/data/release-gate.json"]
+    }
+  ]
+}

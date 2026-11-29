@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-11-29T08:40:12.754Z",
+  "status": "no_outtake_sources_found",
+  "sourceDirectories": [],
+  "groups": [],
+  "reviewRoute": "/internal-candidates",
+  "reviewRules": [
+    "确认原图与自动生成 B 图构图一致。",
+    "确认三处差异在 320px 手机屏幕上可辨认。",
+    "确认热点坐标能点中差异且不会误触。",
+    "确认奖励视频与该废片场次对应。"
+  ]
+}

@@ -1,0 +1,5 @@
+- [OpenAPI and Zod compatibility](openapi-zod-compatibility.md) — Keep integer-like generated API fields as number until this workspace upgrades its Zod generator/runtime pairing.
+- [Clerk production build guard](clerk-production-build-guard.md) — Published static builds must receive a live Clerk key; fail closed instead of shipping a development-key bundle.
+- [Playwright runtime libraries](playwright-runtime-libraries.md) — Browser smoke checks need explicit Chromium system libraries in this Nix workspace.
+- [Difference asset contract sync](difference-asset-contract-sync.md) — Runtime B variants and puzzle-contract pairs must stay aligned, including checksums and hotspots.
+- [Account-scoped progress storage](account-scoped-progress-storage.md) — Authenticated game state must use user-scoped browser keys; anonymous legacy data stays backup-only.

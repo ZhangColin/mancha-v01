@@ -1,0 +1,550 @@
+{
+  "schemaVersion": "mancha-puzzle-contract-v0.3",
+  "episodeId": "XHC-S01-E01",
+  "episodeTitle": "最后一枚螺丝",
+  "chapterId": "XHC-S01-E01-C01",
+  "difficultyProfile": {
+    "id": "easy-v1",
+    "visualContrast": "medium",
+    "hitTargetCssPx": 52,
+    "broadRegionGuidance": true
+  },
+  "contentStatus": {
+    "currentShots": 3,
+    "currentRounds": 9,
+    "targetRounds": "9-11",
+    "status": "target_round_range_reached_pending_blind_qa",
+    "externalReleaseAllowed": false
+  },
+  "shots": [
+    {
+      "shotId": "XHC-S01-E01-SH001",
+      "shotCode": "SH001",
+      "rounds": [
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH001-R01",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh001-r01",
+          "observationWindow": {
+            "renderMode": "object-cover",
+            "objectPosition": "50% 48%"
+          },
+          "difficulty": 1,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH001-FIRST|v03|06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "x": 0,
+            "y": 0.322,
+            "width": 1,
+            "height": 0.316,
+            "revision": 2
+          },
+          "pair": {
+            "imageA": "/assets/sh001-first-v03.png",
+            "imageB": "/assets/sh001-first-v03.png",
+            "sha256A": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "sha256B": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "derivationMode": "same_base_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            {
+              "id": "lamp",
+              "shape": "circle",
+              "x": 0.82,
+              "y": 0.22,
+              "radius": 0.079,
+              "explanation": "右上警示灯的罩盖角度反了"
+            },
+            {
+              "id": "meter",
+              "shape": "circle",
+              "x": 0.68,
+              "y": 0.7,
+              "radius": 0.079,
+              "explanation": "仪表指针偏过了一小格"
+            },
+            {
+              "id": "bolt",
+              "shape": "circle",
+              "x": 0.37,
+              "y": 0.78,
+              "radius": 0.079,
+              "explanation": "螺帽内槽由六角变成圆槽"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH001-CANDIDATE",
+          "aiDisclosure": "AI source image with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 4
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH001-R02",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh001-r02",
+          "observationWindow": {
+            "renderMode": "object-cover",
+            "objectPosition": "50% 20%"
+          },
+          "difficulty": 1,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH001-FIRST|v03|06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "x": 0,
+            "y": 0.137,
+            "width": 1,
+            "height": 0.316,
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh001-first-v03.png",
+            "imageB": "/assets/sh001-first-v03.png",
+            "sha256A": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "sha256B": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "derivationMode": "same_base_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            {
+              "id": "countdown-segment",
+              "shape": "circle",
+              "x": 0.52,
+              "y": 0.18,
+              "radius": 0.079,
+              "explanation": "倒计时中段多了一道暗色断口"
+            },
+            {
+              "id": "wall-status",
+              "shape": "circle",
+              "x": 0.21,
+              "y": 0.63,
+              "radius": 0.079,
+              "explanation": "左侧状态灯的亮度低了一级"
+            },
+            {
+              "id": "communicator",
+              "shape": "circle",
+              "x": 0.61,
+              "y": 0.82,
+              "radius": 0.079,
+              "explanation": "耳侧通讯器的反光方向反了"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH001-CANDIDATE",
+          "aiDisclosure": "AI source image with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH001-R03",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh001-r03",
+          "observationWindow": {
+            "renderMode": "object-cover",
+            "objectPosition": "50% 78%"
+          },
+          "difficulty": 2,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH001-FIRST|v03|06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "x": 0,
+            "y": 0.533,
+            "width": 1,
+            "height": 0.316,
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh001-first-v03.png",
+            "imageB": "/assets/sh001-first-v03.png",
+            "sha256A": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "sha256B": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+            "derivationMode": "same_base_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            {
+              "id": "screw-cap",
+              "shape": "circle",
+              "x": 0.62,
+              "y": 0.37,
+              "radius": 0.079,
+              "explanation": "手中螺丝头的十字槽转了方向"
+            },
+            {
+              "id": "gauge-red",
+              "shape": "circle",
+              "x": 0.7,
+              "y": 0.51,
+              "radius": 0.079,
+              "explanation": "工具盒能量条末格的色温偏暖"
+            },
+            {
+              "id": "belt-latch",
+              "shape": "circle",
+              "x": 0.52,
+              "y": 0.84,
+              "radius": 0.079,
+              "explanation": "腰间锁扣右侧少了一道压纹"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH001-CANDIDATE",
+          "aiDisclosure": "AI source image with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        }
+      ]
+    },
+    {
+      "shotId": "XHC-S01-E01-SH003",
+      "shotCode": "SH003",
+      "rounds": [
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH003-R01",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "director_choice",
+          "difficulty": 1,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH003-FIRST|v02|ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+              "productionReviewStatus": "generated_pending_review",
+              "gameRightsStatus": "internal_prototype_only"
+            },
+            {
+              "sourceAssetKey": "REF-E01-SH003-FIRST|v03|adba2576df9ee59010110c23ef8092f5cfabe3719c6dee6b2611701def583b0b",
+              "productionReviewStatus": "generated_pending_review",
+              "gameRightsStatus": "internal_prototype_only"
+            },
+            {
+              "sourceAssetKey": "REF-E01-SH003-LAST|v03|58def3f3d5a6ad31dfa24e109d5329cbd54d2b75131de1b930ca355835dbf5e5",
+              "productionReviewStatus": "generated_pending_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "continuityContract": [
+            "螺丝已摆脱链条",
+            "螺丝正面对林见星",
+            "蓝色主眼已经亮起"
+          ],
+          "candidateIds": ["A", "B", "C"],
+          "candidates": [
+            {
+              "id": "A",
+              "image": "/assets/sh003-first-v03.png",
+              "sha256": "adba2576df9ee59010110c23ef8092f5cfabe3719c6dee6b2611701def583b0b",
+              "label": "链条仍在，主眼未亮"
+            },
+            {
+              "id": "B",
+              "image": "/assets/sh003-first-v02.png",
+              "sha256": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+              "label": "已脱困，蓝色主眼亮起"
+            },
+            {
+              "id": "C",
+              "image": "/assets/sh003-last-v03.png",
+              "sha256": "58def3f3d5a6ad31dfa24e109d5329cbd54d2b75131de1b930ca355835dbf5e5",
+              "label": "链条未解除，动作方向不符"
+            }
+          ],
+          "correctAnswer": "B",
+          "answerExplanation": "B 同时满足脱离链条、朝向正确和蓝色主眼亮起三项书面条件。",
+          "rewardVideoId": "XHC-S01-E01-SH003-CANDIDATE",
+          "aiDisclosure": "AI generated historical candidates used for internal continuity testing",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 1
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH003-R02",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh003-r02",
+          "observationWindow": {
+            "renderMode": "object-cover",
+            "objectPosition": "50% 46%"
+          },
+          "difficulty": 1,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH003-FIRST|v02|ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+              "productionReviewStatus": "generated_pending_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "x": 0,
+            "y": 0.314,
+            "width": 1,
+            "height": 0.316,
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh003-first-v02.png",
+            "imageB": "/assets/sh003-first-v02.png",
+            "sha256A": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+            "sha256B": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+            "derivationMode": "same_base_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            {
+              "id": "main-eye-red",
+              "shape": "circle",
+              "x": 0.8,
+              "y": 0.74,
+              "radius": 0.079,
+              "explanation": "螺丝主眼内圈少了一道高光"
+            },
+            {
+              "id": "antenna-beacon-green",
+              "shape": "circle",
+              "x": 0.9,
+              "y": 0.5,
+              "radius": 0.079,
+              "explanation": "螺丝天线顶端的反光点偏了一格"
+            },
+            {
+              "id": "wrist-screen-blue",
+              "shape": "circle",
+              "x": 0.38,
+              "y": 0.66,
+              "radius": 0.079,
+              "explanation": "林见星腕屏末端的波形方向反了"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH003-CANDIDATE",
+          "aiDisclosure": "AI source image with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH003-R03",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh003-r03",
+          "observationWindow": {
+            "renderMode": "object-cover",
+            "objectPosition": "50% 70%"
+          },
+          "difficulty": 2,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH003-FIRST|v02|ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+              "productionReviewStatus": "generated_pending_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "x": 0,
+            "y": 0.479,
+            "width": 1,
+            "height": 0.316,
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh003-first-v02.png",
+            "imageB": "/assets/sh003-first-v02.png",
+            "sha256A": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+            "sha256B": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+            "derivationMode": "same_base_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            {
+              "id": "belt-lock-red",
+              "shape": "circle",
+              "x": 0.08,
+              "y": 0.31,
+              "radius": 0.079,
+              "explanation": "林见星腰带锁孔由横槽变成竖槽"
+            },
+            {
+              "id": "chest-ring-green",
+              "shape": "circle",
+              "x": 0.84,
+              "y": 0.74,
+              "radius": 0.079,
+              "explanation": "螺丝胸口维修环少了一格刻度"
+            },
+            {
+              "id": "floor-marker-blue",
+              "shape": "circle",
+              "x": 0.52,
+              "y": 0.92,
+              "radius": 0.079,
+              "explanation": "地面轨迹线中间断开了一小段"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH003-CANDIDATE",
+          "aiDisclosure": "AI source image with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        }
+      ]
+    },
+    {
+      "shotId": "XHC-S01-E01-SH005",
+      "shotCode": "SH005",
+      "rounds": [
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH005-R01",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh005-r01",
+          "observationWindow": {
+            "renderMode": "background-crop",
+            "backgroundSize": "200% auto",
+            "backgroundPosition": "0% 0%"
+          },
+          "difficulty": 2,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH005-ACTION|v03|05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "sourceGrid": "2x2",
+            "panel": "top_left",
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh005-action-v03.png",
+            "imageB": "/assets/sh005-action-v03.png",
+            "sha256A": "05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+            "sha256B": "05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+            "derivationMode": "panel_crop_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            { "id": "tower-beacon-red", "shape": "circle", "x": 0.61, "y": 0.42, "radius": 0.079, "explanation": "远处氧气塔顶少了一个反光点" },
+            { "id": "gate-alert-amber", "shape": "circle", "x": 0.07, "y": 0.27, "radius": 0.079, "explanation": "入口控制台第二枚灯的色温偏暖" },
+            {
+              "id": "sky-marker-dark",
+              "shape": "polygon",
+              "x": 0.83,
+              "y": 0.2,
+              "points": [[0.74, 0.2], [0.79, 0.11], [0.88, 0.13], [0.92, 0.21], [0.87, 0.29], [0.78, 0.27]],
+              "explanation": "右上云层的透光轮廓发生了变化"
+            }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH005-CANDIDATE",
+          "aiDisclosure": "AI ACTION panel with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH005-R02",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "controlled_difference",
+          "visualKey": "sh005-r02",
+          "observationWindow": {
+            "renderMode": "background-crop",
+            "backgroundSize": "200% auto",
+            "backgroundPosition": "100% 0%"
+          },
+          "difficulty": 2,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH005-ACTION|v03|05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "crop": {
+            "aspectRatio": "16:9",
+            "sourceGrid": "2x2",
+            "panel": "top_right",
+            "revision": 1
+          },
+          "pair": {
+            "imageA": "/assets/sh005-action-v03.png",
+            "imageB": "/assets/sh005-action-v03.png",
+            "sha256A": "05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+            "sha256B": "05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+            "derivationMode": "panel_crop_with_controlled_css_overlay",
+            "derivationRevision": 3
+          },
+          "hotspots": [
+            { "id": "horizon-green-gap", "shape": "circle", "x": 0.55, "y": 0.48, "radius": 0.079, "explanation": "远处灯带有一小段偏回琥珀色" },
+            { "id": "back-beacon-blue", "shape": "circle", "x": 0.51, "y": 0.78, "radius": 0.079, "explanation": "林见星背部挂扣的反光方向反了" },
+            { "id": "scrap-stripe-yellow", "shape": "circle", "x": 0.82, "y": 0.7, "radius": 0.079, "explanation": "右侧废料纹理少了一段斜向划痕" }
+          ],
+          "rewardVideoId": "XHC-S01-E01-SH005-CANDIDATE",
+          "aiDisclosure": "AI ACTION panel with controlled game-layer derivative edits",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 3
+        },
+        {
+          "puzzleId": "MC-XHC-S01-E01-SH005-R03",
+          "processingBatchId": "MANCHA-V01-BATCH-20260820-01",
+          "mode": "sequence_order",
+          "difficulty": 2,
+          "sourceAssets": [
+            {
+              "sourceAssetKey": "REF-E01-SH005-ACTION|v03|05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+              "productionReviewStatus": "pending_re_review",
+              "gameRightsStatus": "internal_prototype_only"
+            }
+          ],
+          "panelExtraction": {
+            "source": "/assets/sh005-action-v03.png",
+            "grid": "2x2",
+            "revision": 1
+          },
+          "orderedFrames": [
+            {
+              "id": 0,
+              "timeSec": 0,
+              "label": "氧气灯仍为绿色，警报尚未触发"
+            },
+            {
+              "id": 1,
+              "timeSec": 2.2,
+              "label": "广播宣布氧气塔将在 72 小时后关闭"
+            },
+            {
+              "id": 2,
+              "timeSec": 6.4,
+              "label": "氧气灯由远到近分区转红"
+            },
+            {
+              "id": 3,
+              "timeSec": 10,
+              "label": "灯海全部转红，林见星决定盘库存"
+            }
+          ],
+          "correctOrder": [0, 1, 2, 3],
+          "rewardVideoId": "XHC-S01-E01-SH005-CANDIDATE",
+          "aiDisclosure": "AI generated ACTION board split into temporal panels for internal testing",
+          "qaStatus": "technical_pass_pending_blind_qa",
+          "qaRevision": 2
+        }
+      ]
+    }
+  ]
+}

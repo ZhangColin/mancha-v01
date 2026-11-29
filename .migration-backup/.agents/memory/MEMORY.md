@@ -1,0 +1,1 @@
+- [Mockup sandbox dependencies](mockup-sandbox-dependencies.md) — newly created mockup artifacts may need their declared dependencies installed before the preview workflow will start.

@@ -1,0 +1,208 @@
+{
+  "product": "漫茬 V0.1",
+  "episodeId": "XHC-S01-E01",
+  "episodeTitle": "最后一枚螺丝",
+  "gameUseStatus": "internal_prototype_only",
+  "productionStatePolicy": "read_only_never_promoted_by_game",
+  "processingBatch": {
+    "id": "MANCHA-V01-BATCH-20260820-01",
+    "method": "existing_source_copy_with_controlled_game_layer_derivatives",
+    "paidGenerationUsed": false
+  },
+  "imageDelivery": {
+    "manifest": "/data/image-manifest.json",
+    "modernFormats": ["avif", "webp"],
+    "fallbackFormat": "png",
+    "responsiveWidths": [320, 640, 960],
+    "loadingPolicy": "current-round-eager-next-round-idle-reward-video-on-demand",
+    "originalsAreImmutable": true
+  },
+  "candidateExpansion": {
+    "entryPath": "/internal-candidates",
+    "shots": ["SH002", "SH004"],
+    "status": "candidate_assets_imported_internal_only",
+    "sourceManifest": "/data/candidate-assets.json",
+    "visualProxyPolicy": "actual_candidate_assets_when_imported_otherwise_existing_internal_proxy",
+    "publicRouteEnabled": false,
+    "cloudProgressSync": "disabled"
+  },
+  "productionContractSource": {
+    "path": "爆款漫剧/prompt-library-app/data/episodes.json",
+    "episodeRecordId": "XHC-S01-E01",
+    "episodeTitle": "最后一枚螺丝",
+    "auditedAt": "2026-08-20",
+    "interpretation": "source production records are read-only; generated or historical candidate status never means approved or preferred"
+  },
+  "rewardVideoSource": {
+    "file": "jimeng-按生成顺序合并-2026-08-16.mp4",
+    "sha256": "f1329c7d5c32a512b7f428e36eaef3281f8da01ffad36a5cb93d97e6aec93b46",
+    "sizeBytes": 15926662,
+    "sourceProjectPolicy": "read_only"
+  },
+  "assets": [
+    {
+      "gameAssetKey": "REF-E01-SH001-FIRST|v03|crop-r1|puzzle-r1|06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+      "file": "/assets/sh001-first-v03.png",
+      "sourceUid": "REF-E01-SH001-FIRST",
+      "sourceVersion": "v03",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH001-FIRST-v03.png",
+      "sourceSha256": "06554b4773a9cde8e7ef75cc5ac2a6a1c2039bba56ebf2d4bcb42f808f9b47fd",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH001-FIRST-v03.json",
+        "episodeShotId": "XHC-S01-E01-SH001",
+        "resultBucket": "generatedResults",
+        "sampleStatusAtAudit": "待重审",
+        "resultStatusAtAudit": "已生成待审核",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 941, "height": 1672, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "待重审",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "controlled_difference_base"
+    },
+    {
+      "gameAssetKey": "REF-E01-SH003-FIRST|v02|director-r1|ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+      "file": "/assets/sh003-first-v02.png",
+      "sourceUid": "REF-E01-SH003-FIRST",
+      "sourceVersion": "v02",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-FIRST-v02.png",
+      "sourceSha256": "ea224f0b378a7838b268704cd57b90f50ecff67ced828a4b2f935b2611b5f312",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-FIRST-v02.json",
+        "episodeShotId": "XHC-S01-E01-SH003",
+        "resultBucket": "historicalGeneratedResults",
+        "sampleStatusAtAudit": "继承前镜尾帧",
+        "resultStatusAtAudit": "已生成待审核",
+        "currentEffectiveSourceId": "REF-E01-SH002-LAST",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 941, "height": 1672, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "继承前镜尾帧",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "director_choice_candidate"
+    },
+    {
+      "gameAssetKey": "REF-E01-SH003-FIRST|v03|director-r1|adba2576df9ee59010110c23ef8092f5cfabe3719c6dee6b2611701def583b0b",
+      "file": "/assets/sh003-first-v03.png",
+      "sourceUid": "REF-E01-SH003-FIRST",
+      "sourceVersion": "v03",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-FIRST-v03.png",
+      "sourceSha256": "adba2576df9ee59010110c23ef8092f5cfabe3719c6dee6b2611701def583b0b",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-FIRST-v03.json",
+        "episodeShotId": "XHC-S01-E01-SH003",
+        "resultBucket": "historicalGeneratedResults",
+        "sampleStatusAtAudit": "继承前镜尾帧",
+        "resultStatusAtAudit": "已生成待审核",
+        "currentEffectiveSourceId": "REF-E01-SH002-LAST",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 941, "height": 1672, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "继承前镜尾帧",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "director_choice_candidate"
+    },
+    {
+      "gameAssetKey": "REF-E01-SH003-LAST|v03|director-r1|58def3f3d5a6ad31dfa24e109d5329cbd54d2b75131de1b930ca355835dbf5e5",
+      "file": "/assets/sh003-last-v03.png",
+      "sourceUid": "REF-E01-SH003-LAST",
+      "sourceVersion": "v03",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-LAST-v03.png",
+      "sourceSha256": "58def3f3d5a6ad31dfa24e109d5329cbd54d2b75131de1b930ca355835dbf5e5",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH003-LAST-v03.json",
+        "episodeShotId": "XHC-S01-E01-SH003",
+        "resultBucket": "generatedResults",
+        "sampleStatusAtAudit": "待重审",
+        "resultStatusAtAudit": "已生成待审核",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 941, "height": 1672, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "待重审",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "director_choice_candidate"
+    },
+    {
+      "gameAssetKey": "REF-E01-SH005-ACTION|v03|panels-r1|05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+      "file": "/assets/sh005-action-v03.png",
+      "sourceUid": "REF-E01-SH005-ACTION",
+      "sourceVersion": "v03",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH005-ACTION-v03.png",
+      "sourceSha256": "05a5c946f728c3e09fca3089d65cc52c1ed968fa0781ef3a80f1be378399dcc9",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH005-ACTION-v03.json",
+        "episodeShotId": "XHC-S01-E01-SH005",
+        "resultBucket": "generatedResults",
+        "sampleStatusAtAudit": "待重审",
+        "resultStatusAtAudit": "已生成待审核",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 1330, "height": 1183, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "待重审",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "sequence_board"
+    },
+    {
+      "gameAssetKey": "REF-E01-SH005-FIRST|v03|hook-r1|cda1778921b6ea1c29bf230b98f03d9d1441da11555b3b0d4f61ee07279f3875",
+      "file": "/assets/sh005-first-v03.png",
+      "sourceUid": "REF-E01-SH005-FIRST",
+      "sourceVersion": "v03",
+      "sourcePath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH005-FIRST-v03.png",
+      "sourceSha256": "cda1778921b6ea1c29bf230b98f03d9d1441da11555b3b0d4f61ee07279f3875",
+      "sourceRecord": {
+        "versionSidecarPath": "爆款漫剧/prompt-library-app/generated/reference-samples/REF-E01-SH005-FIRST-v03.json",
+        "episodeShotId": "XHC-S01-E01-SH005",
+        "resultBucket": "historicalGeneratedResults",
+        "sampleStatusAtAudit": "继承前镜尾帧",
+        "resultStatusAtAudit": "已生成待审核",
+        "currentEffectiveSourceId": "REF-E01-SH004-LAST",
+        "approvalOrPreferenceEvidence": "not_present"
+      },
+      "imageTechnical": { "width": 941, "height": 1672, "bitDepth": 8, "pngColorType": 2, "colorModel": "RGB" },
+      "productionSampleStatus": "继承前镜尾帧",
+      "productionResultStatus": "已生成待审核",
+      "gameRole": "story_hook_base"
+    }
+  ],
+  "rewardVideos": [
+    {
+      "id": "XHC-S01-E01-SH001-CANDIDATE",
+      "gameAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-0-5|f4ab03a6c9a9743aa9961be19396eb764a579946bea9f9b485e60f71864f6b74",
+      "file": "/assets/reward-sh001.mp4",
+      "source": "jimeng-按生成顺序合并-2026-08-16.mp4",
+      "sourceRangeSec": [0, 5],
+      "fileSha256": "f4ab03a6c9a9743aa9961be19396eb764a579946bea9f9b485e60f71864f6b74",
+      "durationSec": 5,
+      "video": { "codec": "h264", "width": 540, "height": 960 },
+      "audio": { "codec": "aac", "sampleRate": 44100, "channels": 2 },
+      "productionRegistration": "unverified",
+      "gameUseStatus": "internal_prototype_only"
+    },
+    {
+      "id": "XHC-S01-E01-SH003-CANDIDATE",
+      "gameAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-10-16|60473935c7ed7e8b515cabce78b6609e4debcd1af52963cb9abe5c8a6c6baada",
+      "file": "/assets/reward-sh003.mp4",
+      "source": "jimeng-按生成顺序合并-2026-08-16.mp4",
+      "sourceRangeSec": [10, 16],
+      "fileSha256": "60473935c7ed7e8b515cabce78b6609e4debcd1af52963cb9abe5c8a6c6baada",
+      "durationSec": 6,
+      "video": { "codec": "h264", "width": 540, "height": 960 },
+      "audio": { "codec": "aac", "sampleRate": 44100, "channels": 2 },
+      "productionRegistration": "unverified",
+      "gameUseStatus": "internal_prototype_only"
+    },
+    {
+      "id": "XHC-S01-E01-SH005-CANDIDATE",
+      "gameAssetKey": "jimeng-按生成顺序合并-2026-08-16.mp4|range-22-32|1852472e250b3cc8958ac09442a5fc7054a3825ba95c79b82d24a693fa52264e",
+      "file": "/assets/reward-sh005.mp4",
+      "source": "jimeng-按生成顺序合并-2026-08-16.mp4",
+      "sourceRangeSec": [22, 32],
+      "fileSha256": "1852472e250b3cc8958ac09442a5fc7054a3825ba95c79b82d24a693fa52264e",
+      "durationSec": 10,
+      "video": { "codec": "h264", "width": 540, "height": 960 },
+      "audio": { "codec": "aac", "sampleRate": 44100, "channels": 2 },
+      "productionRegistration": "unverified",
+      "gameUseStatus": "internal_prototype_only"
+    }
+  ]
+}

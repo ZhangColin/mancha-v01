@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "mancha-event-contract-v1",
+  "storage": "player_events_device_local_then_explicit_qa_import",
+  "qaEvidenceStorage": "project_d1_after_human_origin_attestation",
+  "identity": "anonymous_session_without_account",
+  "coordinateSystems": {
+    "difference_tap.x_y": "normalized_0_to_1_after_inverse_zoom_pan",
+    "puzzle_contract.hotspots.x_y": "normalized_0_to_1"
+  },
+  "events": {
+    "session_start": ["version", "source"],
+    "story_hook_start": ["shotId", "minimumDisplayMs"],
+    "story_hook_complete": ["shotId", "durationMs"],
+    "episode_view": ["episodeId", "source", "viewportWidth", "viewportHeight", "devicePixelRatio"],
+    "shot_start": ["shotId", "mode"],
+    "puzzle_start": ["puzzleId", "difficulty", "timeLimitSeconds"],
+    "difference_tap": ["puzzleId", "hotspotId", "correct", "x", "y", "elapsedMs", "zoom"],
+    "countdown_penalty": ["puzzleId", "reason", "penaltySeconds", "remainingSeconds"],
+    "puzzle_timeout": ["puzzleId", "trigger", "timeLimitSeconds"],
+    "hint_use": ["puzzleId", "remaining", "elapsedMs"],
+    "puzzle_complete": ["puzzleId", "durationMs", "mistakes", "hints"],
+    "shot_complete": ["shotId", "totalDurationMs", "retryCount"],
+    "reward_video_start": ["rewardVideoId", "loadMs"],
+    "reward_video_complete": ["rewardVideoId", "watchedMs", "completed"],
+    "next_shot_click": ["fromShotId", "toShotId", "delayMs"],
+    "retry_select": ["method", "free", "retainedProgress"],
+    "share_card_create": ["templateId", "result"],
+    "fairness_feedback": ["result", "anonymous"]
+  },
+  "privacy": {
+    "collectPersonalProfile": false,
+    "collectAccountId": false,
+    "collectRawTouchOutsidePuzzle": false,
+    "publicReleaseRequiresPrivacyPolicyAndConsent": true
+  }
+}

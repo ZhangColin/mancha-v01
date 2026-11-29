@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  --bg: #11191a;
+  --surface: #1b2525;
+  --surface-soft: rgba(255,255,255,.045);
+  --ink: #efeada;
+  --muted: #a9b2ad;
+  --quiet: #697674;
+  --coral: #ffb49a;
+  --lime: #d6df7e;
+  --lime-ink: #26310d;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { background: #e9e8e4; color: var(--ink); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+button { font: inherit; }
+button:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+
+.frame {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+}
+.frame::before {
+  content: '';
+  position: absolute;
+  inset: -10%;
+  z-index: -2;
+  background: linear-gradient(180deg, rgba(4,8,9,.42), rgba(7,11,12,.76)), url('/__mockup/images/timeout-recovery/sh001-first-v03.png') center / cover;
+  filter: blur(10px) saturate(.55) brightness(.42);
+  transform: scale(1.08);
+}
+.frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 82% 23%, rgba(214,223,126,.12), transparent 25%),
+    linear-gradient(180deg, rgba(7,12,13,.02) 30%, rgba(7,12,13,.58) 66%, rgba(7,12,13,.86));
+}
+.frame-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: min(100%, 460px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 18px 12px 12px;
+}
+.scene-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 4px 12px;
+  color: rgba(239,234,218,.68);
+  font: 8px/1 'DM Mono', monospace;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.scene-status span:last-child { color: var(--lime); }
+
+.current-sheet {
+  width: 100%;
+  padding: 18px 15px 15px;
+  border: 1px solid rgba(241,123,88,.48);
+  border-radius: 20px;
+  background: #1b2525;
+  box-shadow: 0 25px 80px rgba(0,0,0,.5);
+}
+.current-head, .recovery-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--coral);
+  font: 800 8px/1.2 'DM Mono', monospace;
+  letter-spacing: .13em;
+}
+.current-head h2, .recovery-head h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 23px;
+  letter-spacing: -.05em;
+}
+.close-button {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(239,234,210,.15);
+  border-radius: 11px;
+  color: var(--muted);
+  background: rgba(255,255,255,.04);
+}
+.sheet-copy {
+  margin: 0 0 15px;
+  color: #c9cbc3;
+  font-size: 11px;
+  line-height: 1.65;
+}
+.status-badge {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 14px;
+  border: 1px solid rgba(214,223,126,.3);
+  border-radius: 14px;
+  background: rgba(214,223,126,.08);
+}
+.status-badge span { color: var(--muted); font-size: 9px; }
+.status-badge strong { color: var(--lime); font: 500 28px/1 'DM Mono', monospace; }
+.sheet-button {
+  display: inline-flex;
+  width: 100%;
+  min-height: 49px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  border-radius: 13px;
+  color: var(--lime-ink);
+  background: var(--lime);
+  font-size: 11px;
+  font-weight: 800;
+}
+.sheet-button.secondary {
+  margin-top: 7px;
+  border: 1px solid rgba(239,234,210,.15);
+  color: var(--ink);
+  background: rgba(255,255,255,.045);
+}
+
+/* The redesign is intentionally denser: the status is a header, not a second card. */
+.recovery-frame-content { padding-bottom: 18px; }
+.recovery-sheet {
+  width: 100%;
+  padding: 12px 14px 14px;
+  border: 1px solid rgba(214,223,126,.38);
+  border-radius: 24px 24px 16px 16px;
+  background: linear-gradient(145deg, rgba(31,43,42,.98), rgba(17,26,27,.99));
+  box-shadow: 0 22px 70px rgba(0,0,0,.58), inset 0 1px 0 rgba(255,255,255,.07);
+}
+.sheet-handle {
+  width: 36px;
+  height: 4px;
+  margin: 0 auto 17px;
+  border-radius: 99px;
+  background: rgba(239,234,210,.28);
+}
+.recovery-head { align-items: center; margin-bottom: 13px; }
+.recovery-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 8px;
+  color: var(--coral);
+  font: 800 8px/1.2 'DM Mono', monospace;
+  letter-spacing: .1em;
+}
+.recovery-kicker i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--coral);
+  box-shadow: 0 0 0 4px rgba(241,123,88,.12);
+}
+.recovery-head h2 { font-size: 32px; letter-spacing: -.07em; }
+.recovery-close { width: 38px; height: 38px; border-radius: 50%; }
+.recovery-copy {
+  max-width: 34em;
+  margin: 0 0 14px;
+  color: #c9cbc3;
+  font-size: 10px;
+  line-height: 1.55;
+}
+.recovery-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 14px;
+  padding: 11px 12px;
+  border: 1px solid rgba(239,234,210,.12);
+  border-radius: 12px;
+  background: rgba(8,13,18,.34);
+}
+.recovery-progress span {
+  display: grid;
+  gap: 4px;
+  color: var(--quiet);
+  font: 7px/1.2 'DM Mono', monospace;
+  letter-spacing: .08em;
+}
+.recovery-progress strong {
+  color: var(--ink);
+  font: 11px/1.2 'DM Mono', monospace;
+  letter-spacing: .02em;
+}
+.recovery-progress b {
+  color: var(--coral);
+  font: 600 22px/1 'DM Mono', monospace;
+}
+.recovery-actions { display: grid; gap: 7px; }
+.recovery-actions .sheet-button { min-height: 47px; border-radius: 12px; }
+.recovery-actions .secondary {
+  min-height: 34px;
+  margin-top: 0;
+  border-color: transparent;
+  color: var(--muted);
+  background: transparent;
+  font-size: 9px;
+  font-weight: 600;
+}
+.recovery-footnote {
+  margin: 12px 2px 0;
+  color: var(--quiet);
+  font: 7px/1.4 'DM Mono', monospace;
+  text-align: center;
+}
+
+@media (max-width: 359px) {
+  .frame-content { padding-inline: 9px; }
+  .current-sheet { padding: 16px 12px 12px; }
+  .current-head h2 { font-size: 21px; }
+  .sheet-copy { font-size: 10px; line-height: 1.55; }
+  .status-badge { padding: 12px; }
+  .status-badge strong { font-size: 25px; }
+  .recovery-sheet { padding-inline: 12px; }
+  .recovery-head h2 { font-size: 29px; }
+}

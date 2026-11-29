@@ -1,0 +1,8 @@
+{
+  "pid": 2524,
+  "port": 5000,
+  "hostname": "0.0.0.0",
+  "appUrl": "http://localhost:5000",
+  "startedAt": 1787763543371,
+  "cwd": "/home/runner/workspace"
+}
